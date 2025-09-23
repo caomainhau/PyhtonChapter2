@@ -1,0 +1,5 @@
+gia = float(input("Giá bữa ăn: "))
+print("Số tiền cho bữa ăn:", gia)
+print("Tiền boa", (gia * 18)/100)
+print("Thuế:", (gia * 5)/100)
+print("Tổng giá trị", gia + (gia * 18)/100 + (gia * 5)/100)
