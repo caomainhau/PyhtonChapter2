@@ -1,0 +1,10 @@
+import math
+a = int (input("Nhập số a: "))
+b = int (input("Nhập số b: "))
+print("Tổng của a và b: ", a + b)
+print("Hiệu của a và b: ", a - b)
+print("Tích của a và b: ", a * b)
+print("Thương của a và b: ", a / b)
+print("Phần dư của a khi chia cho b: ", a % b)
+print("Kết quả của log10a là: ", math.log10(a))
+print("Kết quả của a mũ b là: ", a ** b)
